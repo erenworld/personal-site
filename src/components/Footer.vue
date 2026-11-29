@@ -16,7 +16,7 @@ import siteConfig from '../site-config'
       <span class="flex items-center gap-2">
         <a href="https://teknetwork.vercel.app/#erenkad.com?nav=prev" class="prose-link"
           aria-label="Previous site in the Epitech CS Webring">←</a>
-        <a href="https://teknetwork.vercel.app/#erenkad.com" target="_blank" rel="noopener noreferrer"
+        <a href="https://teknetwork.vercel.app/" target="_blank" rel="noopener noreferrer"
           class="text-link flex items-center" aria-label="Epitech CS Webring">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 177.648 44.102" class="h-4 w-auto" fill="currentColor"
             role="img" aria-hidden="true">
