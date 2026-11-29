@@ -15,5 +15,18 @@ import siteConfig from '../site-config'
       </a>
 
     </div>
+    <div class="flex items-center gap-2 text-main">
+      <a href="https://teknetwork.vercel.app/#erenkad.com?nav=prev" class="prose-link"
+        aria-label="Previous site in the Epitech CS Webring">←</a>
+      <a href="https://teknetwork.vercel.app/#erenkad.com" target="_blank" rel="noopener noreferrer"
+        aria-label="Epitech CS Webring">
+        <img src="https://teknetwork.vercel.app/icon.black.svg" alt="Epitech CS Webring"
+          class="block w-16 h-auto op-80 dark:hidden" />
+        <img src="https://teknetwork.vercel.app/icon.white.svg" alt="Epitech CS Webring"
+          class="hidden w-16 h-auto op-80 dark:block" />
+      </a>
+      <a href="https://teknetwork.vercel.app/#erenkad.com?nav=next" class="prose-link"
+        aria-label="Next site in the Epitech CS Webring">→</a>
+    </div>
   </footer>
 </template>
